@@ -1,0 +1,13 @@
+date,store,product,sales,month
+2025-01-01,Store_A,Product_1,100,1
+2025-01-02,Store_A,Product_1,120,1
+2025-01-03,Store_A,Product_1,130,1
+2025-01-01,Store_B,Product_2,90,1
+2025-01-02,Store_B,Product_2,95,1
+2025-01-03,Store_B,Product_2,110,1
+2025-01-01,Store_A,Product_2,80,1
+2025-01-02,Store_A,Product_2,85,1
+2025-01-03,Store_A,Product_2,100,1
+2025-01-01,Store_B,Product_1,105,1
+2025-01-02,Store_B,Product_1,115,1
+2025-01-03,Store_B,Product_1,125,1
